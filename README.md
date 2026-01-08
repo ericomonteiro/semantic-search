@@ -2,7 +2,7 @@
 
 A powerful command-line tool for performing **semantic searches** over local documents using vector embeddings. Unlike traditional keyword search, this tool understands the **context** and **meaning** of your queries.
 
-![Go Version](https://img.shields.io/badge/Go-1.24+-00ADD8?style=flat&logo=go)
+![Go Version](https://img.shields.io/badge/Go-1.25+-00ADD8?style=flat&logo=go)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)
 
