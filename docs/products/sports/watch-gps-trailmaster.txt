@@ -1,0 +1,30 @@
+Product: GPS Sports Watch - TrailMaster X
+SKU: WATCH-GPS-TRAIL-X
+Price: $449.00
+Category: Wearables
+
+Description:
+Your ultimate training partner for any terrain. The TrailMaster X features multi-band GPS for accurate tracking even in dense forests and urban canyons. Preloaded topographic maps with turn-by-turn navigation keep you on course. Track over 30 sport profiles including running, cycling, swimming, skiing, and hiking. Solar charging extends battery life up to 40 days in smartwatch mode.
+
+Features:
+- Multi-band GPS (GPS, GLONASS, Galileo)
+- Preloaded topo maps with navigation
+- Heart rate monitor (wrist-based)
+- Pulse oximeter (SpO2)
+- Barometric altimeter
+- Compass and gyroscope
+- Music storage (32GB)
+- Contactless payments
+
+Battery Life:
+- Smartwatch mode: 28 days (40 with solar)
+- GPS mode: 60 hours (80 with solar)
+- Max battery GPS: 150 hours
+
+Durability:
+- Water rating: 10 ATM (100m)
+- Operating temp: -20°C to 60°C
+- MIL-STD-810 certified
+- Sapphire crystal display
+
+Compatibility: iOS, Android, Windows, Mac

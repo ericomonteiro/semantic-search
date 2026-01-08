@@ -1,0 +1,15 @@
+Product: Wireless Noise-Canceling Headphones Pro
+SKU: HP-WNC-PRO-BLK
+Price: $349.99
+Category: Audio
+
+Description:
+Premium wireless headphones with industry-leading active noise cancellation. Perfect for travel, work, or immersive music listening. Features adaptive sound control that adjusts to your environment. Up to 30 hours of battery life with quick charge capability - 10 minutes gives you 5 hours of playback. Comfortable memory foam ear cushions for all-day wear.
+
+Specifications:
+- Driver Size: 40mm
+- Frequency Response: 4Hz - 40kHz
+- Battery Life: 30 hours (ANC on)
+- Noise Cancellation: Adaptive ANC with transparency mode
+- Connectivity: Bluetooth 5.2, 3.5mm aux
+- Weight: 254g

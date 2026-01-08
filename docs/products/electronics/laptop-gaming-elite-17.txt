@@ -1,0 +1,15 @@
+Product: Gaming Laptop Elite
+SKU: LAP-GAME-ELITE-17
+Price: $1,899.99
+Category: Computers
+
+Description:
+Dominate your games with this high-performance gaming laptop. Equipped with the latest graphics card and a blazing-fast processor for smooth gameplay at maximum settings. The 17.3" QHD display with 240Hz refresh rate ensures you never miss a frame. Advanced cooling system with liquid metal thermal compound keeps temperatures low during intense gaming sessions. RGB keyboard with per-key customization.
+
+Specifications:
+- Processor: Intel Core i9-13900HX
+- Graphics: NVIDIA RTX 4080 12GB
+- RAM: 32GB DDR5-5600
+- Storage: 1TB NVMe SSD
+- Display: 17.3" QHD 240Hz IPS
+- Battery: 90Wh, up to 6 hours

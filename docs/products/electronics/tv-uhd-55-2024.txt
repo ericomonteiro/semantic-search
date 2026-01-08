@@ -1,0 +1,15 @@
+Product: Ultra HD Smart TV 55"
+SKU: TV-UHD-55-2024
+Price: $699.99
+Category: Television
+
+Description:
+Experience stunning 4K resolution with our Ultra HD Smart TV. Features include HDR10+ support, Dolby Vision, and a 120Hz refresh rate for smooth motion. Built-in smart platform with access to Netflix, Prime Video, Disney+, and hundreds of other streaming apps. Voice control compatible with Alexa and Google Assistant. Slim bezel design with wall-mount capability.
+
+Specifications:
+- Screen Size: 55 inches
+- Resolution: 3840 x 2160 (4K UHD)
+- Refresh Rate: 120Hz
+- HDR: HDR10+, Dolby Vision
+- Connectivity: 4x HDMI 2.1, 2x USB, Wi-Fi 6, Bluetooth 5.0
+- Audio: 20W speakers with Dolby Atmos

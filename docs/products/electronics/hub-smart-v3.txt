@@ -1,0 +1,14 @@
+Product: Smart Home Hub Controller
+SKU: HUB-SMART-V3
+Price: $129.99
+Category: Smart Home
+
+Description:
+The central brain for your smart home ecosystem. Compatible with over 10,000 smart devices across all major protocols including Zigbee, Z-Wave, Thread, and Matter. Control lights, thermostats, locks, cameras, and more from a single app. Create powerful automations with our intuitive visual editor. Local processing ensures your smart home works even without internet.
+
+Specifications:
+- Protocols: Zigbee 3.0, Z-Wave Plus, Thread, Matter, Wi-Fi, Bluetooth
+- Processor: Quad-core ARM Cortex-A55
+- Storage: 8GB eMMC
+- Connectivity: Ethernet, Wi-Fi 6
+- Voice Assistants: Alexa, Google, Siri (via HomeKit)

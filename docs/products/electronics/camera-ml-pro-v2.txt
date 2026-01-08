@@ -1,0 +1,15 @@
+Product: Professional Mirrorless Camera Body
+SKU: CAM-ML-PRO-V2
+Price: $2,499.00
+Category: Photography
+
+Description:
+Capture professional-quality photos and videos with our flagship mirrorless camera. Features a 45MP full-frame sensor with advanced autofocus system covering 93% of the frame. Shoots 4K video at 60fps and 8K at 30fps. In-body image stabilization provides up to 8 stops of shake reduction. Weather-sealed magnesium alloy body built for professional use.
+
+Specifications:
+- Sensor: 45MP Full-Frame CMOS
+- ISO Range: 100-51200 (expandable to 204800)
+- Autofocus: 693 phase-detection points
+- Video: 8K30p, 4K60p, 1080p120
+- Stabilization: 5-axis IBIS, 8 stops
+- Storage: Dual CFexpress Type B slots
